@@ -1,0 +1,14 @@
+Fig_1F+J_Extended_1B: shape (14, 14), numeric cells 146, windows tested 148, hits 0
+Fig_1G: shape (14, 11), numeric cells 101, windows tested 79, hits 0
+Fig_1L_3G_normalized: shape (15, 20), numeric cells 252, windows tested 344, hits 0
+Fig_1L_3G_artery: shape (70110, 4), numeric cells 210327, windows tested 210234, hits 0
+Fig_1L_3G_tropho: shape (43391, 4), numeric cells 130170, windows tested 130087, hits 0
+Fig_2B: shape (62, 5), numeric cells 261, windows tested 197, hits 0
+Fig_3H+J: shape (22, 7), numeric cells 105, windows tested 80, hits 0
+Fig_4A+B_Extended_4E+F: shape (5, 94), numeric cells 372, windows tested 352, hits 0
+Fig_4D: shape (331, 21), numeric cells 4618, windows tested 7445, hits 0
+Fig_4I: shape (3, 6), numeric cells 10, windows tested 0, hits 0
+Fig_5B: shape (4, 6), numeric cells 18, windows tested 3, hits 0
+Fig_5D+F+G: shape (76, 47), numeric cells 2035, windows tested 3014, hits 0
+Extended_Fig_4H: shape (7, 9), numeric cells 48, windows tested 26, hits 0
+total hits in the other sheets: 0
