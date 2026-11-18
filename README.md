@@ -83,7 +83,7 @@ First cells of five columns (full table, 5,542 pairs, in `compare.csv`; `pos.` i
 5. **Shifted cells.** The twelve reduced cells (check 6) are stored with 13–14 decimals; most other cells have 15–17.
 6. **Column counts** match the legends' implantation-site counts for 7 of 8 groups (AMD E4.5–11.5: 11 columns, legend 10).
 7. **Overlap statistic** (check 8). The Methods compute a Bhattacharyya coefficient from kernel density estimates. With a Gaussian KDE (Scott bandwidth, authors' settings unknown) on all columns of a group, the coefficient is 0.825 for Wild Type, 0.848 Heterozygous, 0.006 Knockout, 0.820 Vehicle, 0.000 AMD E4.5–11.5, 0.042 E4.5–6.5, 0.476 E6.5–8.5, 0.901 E8.5–11.5. The text reports an overlap of "approximately 60%" for Cxcl12 +/+ and +/KO, "absent" for knockout and "1–6%" for the early AMD window. Knockout and early-window values agree with the text under this method; the 60% does not. Restricting to the first column gives 0.895, 0.929, 0.000, 0.900, 0.000, 0.203, 0.659 and 0.971.
-8. **Other sheets.** `screen/scan_other_sheets.py` finds no seed-42 run in the other 13 sheets (normal or uniform stream, windows of 6 cells along columns and rows; `screen/other_sheets_scan.txt`). The original screen tested 776 sequences from `media-6.xlsx` and reported only this sheet (`screen/run_meta_original_screen.json`).
+8. **Other sheets.** `screen/scan_other_sheets.py` finds no seed-42 run in the other 13 sheets (normal or uniform stream, windows of 6 cells along columns and rows; `screen/other_sheets_scan.txt`). The original screen tested 776 sequences from `media-6.xlsx` and reported only this sheet (the screen's run record).
 
 ## Technical notes
 
