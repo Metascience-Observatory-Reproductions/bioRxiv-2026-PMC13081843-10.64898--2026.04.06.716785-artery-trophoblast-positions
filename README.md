@@ -211,3 +211,7 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "Grant support: K.R.-H, NIH/NHLBI (R01-HL128503 and R01-HL171326), Stanford Dunlevie Maternal-Fetal Medicine Center Seed Grant, they are an HHMI investigator; J.B.Z, NIGMS, NIH (T32GM007276) and NSF-GRFP (DGE-1656518); M.N.M. is a Stanford Science Fellow and is supported with K.R.-H in part by grant number GV673607342 from Coefficient Giving."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
